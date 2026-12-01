@@ -1,0 +1,62 @@
+package Pertemuan3;
+
+import java.util.Scanner;
+
+public class implementasiprject3 {
+    public static void main(String[]args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Masukan Nama Pelanggan           : ");
+        String namaPelanggan = input.nextLine();
+
+        System.out.print("Masukan Jumlah tiket Anak        : ");
+        int jumlahAnak = input.nextInt();
+        System.out.print("Masukan Jumlah tiket dewasa      : ");
+        int jumlahDewasa = input.nextInt();
+
+        System.out.println(" ==== \nPILIH PAKET TIKET ====");
+        System.out.println("1.REGULER \n2.VIP");
+        System.out.print("Masukan Pilihan Paket           : ");
+        int paket = input.nextInt();
+
+        String namaPaket = "";
+        double hargatiketAnak = 0;
+        double hargatiketDewasa = 0;
+
+        switch (paket) {
+            case 1:
+                namaPaket = "REGULER";
+                hargatiketAnak = 100000;
+                hargatiketDewasa = 150000;
+                break;
+
+            case 2:
+                namaPaket = "VIP";
+                hargatiketAnak = 150000;
+                hargatiketDewasa = 200000;
+                break;
+
+            default:
+                namaPaket = "TIDAK TERSEDIA";
+                break;
+        }
+
+        if(paket == 1 || paket == 2) {
+            double hitungtotalAnak = hargatiketAnak * jumlahAnak;
+            double hitungtotalDewasa = hargatiketDewasa * jumlahDewasa;
+
+            double totalHarga = hitungtotalAnak + hitungtotalDewasa;
+
+            System.out.println("\n==== PEMBELIAN TIKET TAMAN BERMAIN ====");
+            System.out.println("Nama pelanggan                 : " + namaPelanggan);
+            System.out.println("paket yang di pilih            : " + namaPaket);
+            System.out.println("Jumlah Tiket Anak              : " + jumlahAnak);
+            System.out.println("Jumlah Tiket Dewasa            : " + jumlahDewasa);
+            System.out.println("Total Harga                    : Rp" + totalHarga);
+        } else {
+            System.out.print("TIDAK TERSEDIA, TRANSAKSI DI BATALKAN");
+        }
+        input.close();
+    }
+    
+}

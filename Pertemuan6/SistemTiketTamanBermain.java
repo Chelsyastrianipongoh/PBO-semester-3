@@ -2,7 +2,7 @@ package Pertemuan6;
 
 import java.util.Scanner;
 
-public class TiketTamanBermain {
+public class SistemTiketTamanBermain {
      public static int hitungTotal( int harga, int jumlah) {
         return jumlah * harga ;
     }

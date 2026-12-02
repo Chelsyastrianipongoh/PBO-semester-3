@@ -18,4 +18,4 @@ Pada pertemuan ini, mengerjakan beberapa soal kuis untuk menguji pemahaman menge
    Menggunakan percabangan `if else` untuk menentukan diskon berdasarkan jumlah pembelian tertentu.
 
 4. **Menentukan Hari Berdasarkan Kode**
-   Menggunakan `switch` dan `break` untuk menentukan nama hari berdasarkan kode yang dimasukkan.
+  Menggunakan if else untuk menentukan nama hari berdasarkan kode angka yang dimasukkan.

@@ -61,7 +61,11 @@ public class implementasiproject5 {
             System.out.println("Nama pelanggan                              : " + namaPelanggan);
             System.out.println("paket yang di pilih                         : " + namaPaket);
             System.out.println("Jumlah Tiket Anak                           : " + jumlahAnak);
+<<<<<<< HEAD
             System.out.println("Jumlah Tiket Anak dibawah 5 thn             : " + jumlahAnakdiBawah);
+=======
+            System.out.println("Jumlah Tiket Anak dibawah 5 thn             : " + jumlahAnakdibawah);
+>>>>>>> d6e5e3d (Update)
             System.out.println("Jumlah Tiket Dewasa                         : " + jumlahDewasa);
             System.out.println("Total Harga                             : Rp" + totalHarga);
         } else {

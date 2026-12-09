@@ -1,4 +1,4 @@
-package Pertemuan7;
+package Pertemuan07;
 
 public class taskcallFrameReference {
     public static void tampilkanTiket(String film, String studio, String jadwal) {

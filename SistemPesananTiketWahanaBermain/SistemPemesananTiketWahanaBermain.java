@@ -2,7 +2,7 @@ package SistemPesananTiketWahanaBermain;
 
 import java.util.Scanner;
 
-import Pertemuan9.Transkasi;
+import Pertemuan09.Transkasi;
 
 public class SistemPemesananTiketWahanaBermain {
     public static int HitungTotal (int harga, int jumlah) {

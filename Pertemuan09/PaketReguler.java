@@ -1,4 +1,4 @@
-package Pertemuan9;
+package Pertemuan09;
 
 public class PaketReguler extends DataPaket {
     public PaketReguler() {

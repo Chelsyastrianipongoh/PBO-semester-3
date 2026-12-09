@@ -1,4 +1,4 @@
-package Pertemuan1;
+package Pertemuan01;
 
 public class Lkelilinglingkaran {
     public static void main(String[] args) {

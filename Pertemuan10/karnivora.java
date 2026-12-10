@@ -5,7 +5,6 @@ public class karnivora extends animal {
     private String mangsa;
 
     public karnivora(String nama, int umur, String warnaKulit, String mangsa) {
-
         super(nama, umur, warnaKulit);
         this.mangsa = mangsa;
     }

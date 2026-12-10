@@ -2,8 +2,6 @@ package Pertemuan10;
 
 import java.util.Scanner;
 
-import Pertemuan09.Transkasi;
-
 public class TiketWahanaBermain {
     public static int HitungTotal (int harga, int jumlah) {
         return harga * jumlah;
@@ -59,19 +57,19 @@ public class TiketWahanaBermain {
 
         int TotalBayar = TotalDewasa + TotalAnak;
 
-        Transkasi transaksi = new Transkasi();
+        Transaksi transaksi = new Transaksi();
         transaksi.setTotalBayar(TotalBayar);
         CetakTiket(pelanggan, datapaket, transaksi);
         input.close();
     }
 
-    public static void CetakTiket(Pelanggan pelanggan, ooDataPaket dataPaket, Transkasi Transaksi) {
+    public static void CetakTiket(Pelanggan pelanggan, ooDataPaket dataPaket, Transaksi transaksi) {
         System.out.println(" \n === CETAK TIKET ===");
         System.out.println(" Nama Pelanggan         : " + pelanggan.getNamaPelanggan());
         System.out.println(" Pilihan Paket          : " + dataPaket.getNamaPaket());
         System.out.println(" Jumlah Tiket Dewasa    : " + pelanggan.getTiketDewasa());
         System.out.println(" Jumlah Tiket Anak      : " + pelanggan.getTiketAnak());
         System.out.println(" Jumlah Tiket Anak diBawah Umur : " + pelanggan.getTiketAnakdiBawahUmur());
-        System.out.println(" Total Harga            :Rp " + Transaksi.getTotalBayar());
+        System.out.println(" Total Harga            :Rp " + transaksi.getTotalBayar());
     }
 }

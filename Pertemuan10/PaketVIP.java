@@ -9,7 +9,7 @@ public class PaketVIP extends ooDataPaket {
     public void TampilkanFasilitas() {
        System.out.println(" \n=== FASILITAS PAKET VIP === ");
        System.out.println(" all akses wahana ");
-       System.out.println(" Jalur cepta (fast strack) ");
+       System.out.println(" Jalur cepat (fast strack) ");
        System.out.println(" VIP lounge ");
        System.out.println(" Parade");
     }

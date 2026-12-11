@@ -10,6 +10,8 @@ C
 D
 E
 ```
+### Penjelasanya 
+Baris "B" tidak ikut tercetak karena terjadi exception saat program mencoba mengakses indeks array yang berada di luar batas ukuran array. Ketika exception terjadi, program akan langsung menghentikan eksekusi perintah di dalam blok try dan berpindah ke blok catch untuk menangani kesalahan tersebut. Oleh karena itu, perintah untuk mencetak "B" dilewati. Setelah itu, program menjalankan blok finally yang mencetak "D", kemudian melanjutkan program dan mencetak "E".
 
 ## soal 2 - Identifikasi Jenis Exception
 1. int hasil = 15 / 0;

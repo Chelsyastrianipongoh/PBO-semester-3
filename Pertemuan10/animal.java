@@ -18,7 +18,7 @@ public class animal {
         System.out.println("Umur Hewan: " + getUmur());
         System.out.println("Warna Kulit: " + warnaKulit);
     }
-
+  
     public void makan() {
         System.out.println(nama + " sedang makan.");
     }

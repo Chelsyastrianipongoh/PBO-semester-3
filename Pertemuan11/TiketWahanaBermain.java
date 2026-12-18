@@ -1,4 +1,3 @@
-
 package Pertemuan11;
 
 import java.util.Scanner;
